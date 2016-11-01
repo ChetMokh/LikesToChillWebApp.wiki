@@ -8,7 +8,9 @@ For the Android side of our project, most of our time was spent implementing the
 
 OMDB was also researched, but due to time constrains, we focused on Facebook API so users may log in.
 
-Our webapp has been successfully created. **Chet edit this**
+Our webapp has been successfully created and deployed. We  created the POJOs (Plain Old Java Object) and DAO (Data Access Objects) as well as our Rest Api resources. The user resources is ready and about 90% done. The project is also ready for the new methods and resources.
+Database connection and Webapp are live and we can read, add and update our database from the webapp and soon from the application.
+Both mySQL database and the Maven + Jersey webapp are live and running on AWS. Both interacting to each other smoothly 
 
 The only thing we have left for WebApp is to finish our REST API. However, we were able to hit our midpoint goal of creating a REST to create a profile.
 
@@ -22,7 +24,7 @@ Breakdown of the goals as follows. Each goal out of 100 possible points.
 
 2. MySQL database - 100
 
-3. Maven WebApp - 85
+3. Maven WebApp - 100
 
 4. WebApp on Amazon - 100
 
@@ -32,4 +34,4 @@ Breakdown of the goals as follows. Each goal out of 100 possible points.
 
 7. Matches - N/A
 
-Total: 460 out of 600. Approximately 76.6% of our Midpoint Milestone Goals.
+Total: 475 out of 600. Approximately 79.2% of our Midpoint Milestone Goals.
