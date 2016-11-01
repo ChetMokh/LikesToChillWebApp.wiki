@@ -1,3 +1,5 @@
+[Midpoint Milestone Rubric](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Midpoint-Milestone)
+
 1. Product
 2. Teamwork
 3. Requirements+Design
