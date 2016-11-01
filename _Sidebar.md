@@ -1,7 +1,7 @@
 [Midpoint Milestone Rubric](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Midpoint-Milestone-Rubric)
 
 1. [Product](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Product)
-2. Teamwork
+2. [Teamwork](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Teamwork)
 3. Requirements+Design
 4. Development Process
 5. Testing
