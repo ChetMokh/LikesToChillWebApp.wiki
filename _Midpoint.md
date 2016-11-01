@@ -1,0 +1,7 @@
+1. Product
+2. Teamwork
+3. Requirements+Design
+4. Development Process
+5. Testing
+6. Build+Deploy
+7. Presentation
