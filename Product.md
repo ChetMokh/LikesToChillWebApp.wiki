@@ -18,11 +18,17 @@ User matches was put on hold. We decided that this was more of a second mileston
 
 Breakdown of the goals as follows. Each goal out of 100 possible points.
 1. Login API - 90
+
 2. MySQL database - 100
+
 3. Maven WebApp - 85
+
 4. WebApp on Amazon - 100
+
 5. Android - 70
+
 6. OMDB - 15
+
 7. Matches - N/A
 
 Total: 460 out of 600. Approximately 76.6% of our Midpoint Milestone Goals.
