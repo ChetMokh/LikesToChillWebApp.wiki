@@ -17,6 +17,7 @@ Testing was set up with CircleCi and Phabricator. Unfortunately we weren't able 
 User matches was put on hold. We decided that this was more of a second milestone and not a midpoint milestone after breaking down and understanding the amount of work we would need to put in. Therefore, early on, we altered the Milestone Goal to not include user matching.
 
 Breakdown of the goals as follows. Each goal out of 100 possible points.
+
 1. Login API - 90
 
 2. MySQL database - 100
