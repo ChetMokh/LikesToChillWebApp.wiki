@@ -5,5 +5,5 @@
 3. [Requirements+Design](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Requirements-Design)
 4. [Development Process](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Development-Process)
 5. [Testing](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Testing)
-6. Build+Deploy
+6. Build+Deploy (https://github.com/ChetMokh/LikesToChillWebApp/wiki/Build-Deploy)
 7. [Presentation](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Presentation)
