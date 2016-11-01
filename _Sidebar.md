@@ -2,7 +2,7 @@
 
 1. [Product](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Product)
 2. [Teamwork](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Teamwork)
-3. Requirements+Design
+3. [Requirements+Design](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Requirements-Design)
 4. Development Process
 5. Testing
 6. Build+Deploy
