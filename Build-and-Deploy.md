@@ -5,3 +5,4 @@ Connected the web app and Android app to CircleCi and Phabricator to be able to 
 OMDB Api is going to populate the movie table with all user's favorite movies.
 
 ## Deploy
+Created and deployed mySQL server on AWS RDS. Imported the database into the AWS RDS and made needed revisions and added some test data to the database.
