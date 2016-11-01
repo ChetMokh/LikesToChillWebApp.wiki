@@ -13,19 +13,28 @@ Our [Facebook Group](https://www.facebook.com/groups/118713928584644/).
 4 hours.
 Wireframes were created. We discussed the database layout and attributes.
 Please see Design for wireframe and database layouts.
+Team also discussed the java object models and model classes.
+Hierarchy diagram was also built and discussed. 
 
 # October 9th meeting notes
 3 hours.
 Learning how to set up DynamoDB and create tables/add user data. Data was successfully added to Sean's AWS account.
+We also talked about use of Google Firebase instead of DynamoDB and AWS, we agreed to read and research about it to be able to decide.
 
 # October 12th meeting notes
 2 hours.
 Everyone came back with DynamoDB experience. Discussed how to implement DynamoDB into our database designs.
+We decided against use of Firebase because Dr. Lassen requires AWS as backend host.
 
 # October 17th meeting notes
 2 hours.
-Decided to abandon NoSQL for MySQL since everyone is already familiar with MySQL. Created User table on AWS. Revised database tables to fit current plans.Research for GSON and RetroFit assigned and started.
+Decided to abandon NoSQL for MySQL since everyone is already familiar with MySQL. Created User table on AWS. Revised database tables to fit current plans. Research for GSON and RetroFit assigned and started.
+Deployed mySQL database to AWS RDS server and tested the connection.
+Worked on the Maven + Jersey Rest Api and how we can build the backend. 
+Connected the web app to the RDS mySQL successfully using JDBC library.
 
 # October 23rd meeting notes
 5 hours.
-Went over current sprint, midpoint milestone goals, and next Sprint. Sean and Arash worked on the web app, getting the database to add new users and update user info. Brian and Peter worked on Facebook login and the Android User profile.
+Went over current sprint, midpoint milestone goals, and next Sprint. 
+Sean and Arash worked on the web app, getting the database to add new users and update user info. 
+Brian and Peter worked on Facebook login and the Android User profile.
