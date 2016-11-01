@@ -1,3 +1,11 @@
+Nearly all of our communication has been through Facebook chat and the Facebook group.
+All relevant timelines, links, meeting notes, and research was posted to the Facebook group.
+We have met mostly on Sundays with few exceptions. If Sunday was unavailable, we met through smaller increments through the week.
+
+Our [Pivotal Tracker Project](https://www.pivotaltracker.com/n/projects/1864275).
+Our [Balsamiq Wireframes](https://csumb.mybalsamiq.com/projects/brogrammers/grid).
+
+
 # September 25th meeting notes
 4 hours.
 Wireframes were created. We discussed the database layout and attributes.
