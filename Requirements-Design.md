@@ -3,7 +3,7 @@
 
 Chet
 
-Peter
+[Peter](https://drive.google.com/a/csumb.edu/file/d/0B2Hxet1hqNPadG5MYkdxczhqQmc/view?usp=sharing)
 
 Sean
 
