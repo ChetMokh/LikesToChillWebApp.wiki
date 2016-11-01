@@ -3,8 +3,8 @@ All relevant timelines, links, meeting notes, and research was posted to the Fac
 We have met mostly on Sundays with few exceptions. If Sunday was unavailable, we met through smaller increments through the week.
 
 Our [Pivotal Tracker Project](https://www.pivotaltracker.com/n/projects/1864275).
-Our [Balsamiq Wireframes](https://csumb.mybalsamiq.com/projects/brogrammers/grid).
 
+Our [Wireframes](https://drive.google.com/a/csumb.edu/file/d/0B2Hxet1hqNPaNmphSHlsd1NZXzA/view?usp=sharing)(PDF)
 
 # September 25th meeting notes
 4 hours.
@@ -25,4 +25,4 @@ Decided to abandon NoSQL for MySQL since everyone is already familiar with MySQL
 
 # October 23rd meeting notes
 5 hours.
-Went over current sprint and midpoint milestone goals. Sean and Arash worked on the web app, getting the database to add new users and update user info. Brian and Peter worked on Facebook login and the Android User profile.
+Went over current sprint, midpoint milestone goals, and next Sprint. Sean and Arash worked on the web app, getting the database to add new users and update user info. Brian and Peter worked on Facebook login and the Android User profile.
