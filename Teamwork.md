@@ -1,3 +1,6 @@
+**Teamwork**: communication (wiki), planning and task tracking (Pivotal Tracker = PT), balanced contributions
+
+
 Nearly all of our communication has been through Facebook chat and the Facebook group.
 All relevant timelines, links, meeting notes, and research was posted to the Facebook group.
 We have met mostly on Sundays with few exceptions. If Sunday was unavailable, we met through smaller increments through the week.
