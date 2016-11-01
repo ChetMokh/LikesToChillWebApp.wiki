@@ -28,4 +28,6 @@ A user can log in to the application A user can generate a list of music A user 
 A user can log in to the application - We should have the ability to log into the application using Facebook. This requires the user information to be stored on the SQL database A user can generate a list of music and movies - We will need to have the API implemented in the back end. Having the API's run in the backed will alleviate stress on the phone application. A user can select and add music and movies to their Likes Bucket - After getting the user's likes, we need to store the information on their database.
 ## 6. Flexibility:
 
-If we are running behind schedule, we can create a list of potential matches, rather than showing each person individually and swiping yes or no. If we are running ahead of schedule, we can implement a map API that gives the option to show the other user their locations.
+If we are running behind schedule, we can create a list of potential matches, rather than showing each person individually and swiping yes or no. We can also defer the OMDB API to the next milestone as getting the Facebook API and creating a User is priority.
+
+If we are running ahead of schedule, we can implement a map API that gives the option to show the other user their locations.
