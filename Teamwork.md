@@ -4,8 +4,6 @@ We have met mostly on Sundays with few exceptions. If Sunday was unavailable, we
 
 Our [Pivotal Tracker Project](https://www.pivotaltracker.com/n/projects/1864275).
 
-Our [Wireframes](https://drive.google.com/a/csumb.edu/file/d/0B2Hxet1hqNPaNmphSHlsd1NZXzA/view?usp=sharing)(PDF)
-
 # September 25th meeting notes
 4 hours.
 Wireframes were created. We discussed the database layout and attributes.
