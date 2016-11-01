@@ -1,3 +1,5 @@
+**Requirements+Design**: use cases, cucumber tests, diagrams, wireframes, other artifacts.
+
 ## Detailed Use Cases and UML Diagrams
 [Brian](https://drive.google.com/a/csumb.edu/file/d/0B2Hxet1hqNPabHlIekNnUHVEM00/view?usp=sharing)
 
