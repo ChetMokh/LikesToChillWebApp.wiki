@@ -1,8 +1,20 @@
+# September 25th meeting notes
+4 hours.
+Wireframes were created. We discussed the database layout and attributes.
+Please see Design for wireframe and database layouts.
+
 # October 9th meeting notes
+3 hours.
 Learning how to set up DynamoDB and create tables/add user data. Data was successfully added to Sean's AWS account.
 
-# October 16th meeting notes
-Decided to abandon NoSQL for MySQL since everyone is already familiar with MySQL. Created User table on AWS. Revised database tables to fit current plans.
+# October 12th meeting notes
+2 hours.
+Everyone came back with DynamoDB experience. Discussed how to implement DynamoDB into our database designs.
+
+# October 17th meeting notes
+2 hours.
+Decided to abandon NoSQL for MySQL since everyone is already familiar with MySQL. Created User table on AWS. Revised database tables to fit current plans.Research for GSON and RetroFit assigned and started.
 
 # October 23rd meeting notes
+5 hours.
 Went over current sprint and midpoint milestone goals. Sean and Arash worked on the web app, getting the database to add new users and update user info. Brian and Peter worked on Facebook login and the Android User profile.
