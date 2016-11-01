@@ -1,7 +1,7 @@
 ## Detailed Use Cases and UML Diagrams
 [Brian](https://drive.google.com/a/csumb.edu/file/d/0B2Hxet1hqNPabHlIekNnUHVEM00/view?usp=sharing)
 
-Chet
+[Chet](https://drive.google.com/a/csumb.edu/file/d/0B2Hxet1hqNPadUplczhOQWpWSlE/view?usp=sharing)
 
 [Peter](https://drive.google.com/a/csumb.edu/file/d/0B2Hxet1hqNPadG5MYkdxczhqQmc/view?usp=sharing)
 
