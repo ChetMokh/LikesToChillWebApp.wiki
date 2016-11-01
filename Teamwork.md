@@ -4,7 +4,7 @@ We have met mostly on Sundays with few exceptions. If Sunday was unavailable, we
 
 Our [Pivotal Tracker Project](https://www.pivotaltracker.com/n/projects/1864275).
 
-Our [Facebook Group](https://www.facebook.com/groups/118713928584644/)
+Our [Facebook Group](https://www.facebook.com/groups/118713928584644/).
 
 # September 25th meeting notes
 4 hours.
