@@ -11,6 +11,9 @@ Created a Tomcat 8 server on AWS and deployed the web app. Web app is not comple
 ## OMDB API
 requests from OMDB are all sent to http://www.omdbapi.com/? without the use of a key. Searching for a movie like Frozen by title would be called using http://www.omdbapi.com/?t=frozen&y=&plot=short&r=json to return json data. Some sample code used to return movie data and parse into java objects:
 
+        String url = "http://www.omdbapi.com/?t=" + editTextMovieName.getText().toString() + "&type=movie&y=&plot=short&r=json";
+        new JsonTask().execute(url);
+
         private class JsonTask extends AsyncTask<String, String, String> {
         protected void onPreExecute() {
 
