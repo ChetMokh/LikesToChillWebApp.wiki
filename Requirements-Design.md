@@ -7,7 +7,7 @@
 
 [Peter](https://drive.google.com/a/csumb.edu/file/d/0B2Hxet1hqNPadG5MYkdxczhqQmc/view?usp=sharing)
 
-Sean
+[Sean](https://drive.google.com/open?id=0B-ck5JKWhf4QSDQ4WjJTenF2WGs)
 
 ## [Sitemap](https://drive.google.com/a/csumb.edu/file/d/0B2Hxet1hqNPadVJoTHhYa2dSOTQ/view?usp=sharing)(PDF)
 
