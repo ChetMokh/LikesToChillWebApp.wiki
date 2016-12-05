@@ -39,6 +39,10 @@ Went over current sprint, midpoint milestone goals, and next Sprint.
 Sean and Arash worked on the web app, getting the database to add new users and update user info. 
 Brian and Peter worked on Facebook login and the Android User profile.
 
+# November 26th
+5 hours.
+Passing user id through intents and got okhttp to work with about half of the needed activities, finished updateProfile activity.
+
 # December 1st meeting notes
 6 hours. 
 Connected all Android activities, made sure that returning users were sent to the home page after login instead of the create new user page, UI updates, ManageLikes and SearchForMovies activities completed, and worked on Facebook presentation.
