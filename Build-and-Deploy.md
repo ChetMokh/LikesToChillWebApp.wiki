@@ -11,6 +11,7 @@ Created a Tomcat 8 server on AWS and deployed the web app.
 ## API
 
 Requests are sent to our MySQL database through elastic beanstalk. From an android application, inside of a class extending AsyncTask, the following code can be run to add a new user to the database:
+
             @Override
         protected String doInBackground(String... urls) {
             try {
