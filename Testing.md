@@ -9,11 +9,11 @@ We also developed number of integration test to test every line of our code and 
 [Integration Tests]
 (https://github.com/ChetMokh/LikesToChillWebApp/tree/master/src/test/java/softwareEngineering/LikesToChillWebApp/Integration/Test)
 
-We are using Circle Ci for continuous integration and deployment. 
-[You can see our Circle Ci here.](https://circleci.com/gh/ChetMokh/LikesToChillWebApp/tree/master)
+We are using Circle Ci for continuous integration and deployment.
+[Check Circle Ci here](https://circleci.com/gh/ChetMokh/LikesToChillWebApp/tree/master)
 
 We are also using CodeCov to see how much of our code is covered in our tests. 
-[You can check our CodeCov here.](https://codecov.io/gh/ChetMokh/LikesToChillWebApp)
+[Check CodeCov here](https://codecov.io/gh/ChetMokh/LikesToChillWebApp)
 
 
 ***
