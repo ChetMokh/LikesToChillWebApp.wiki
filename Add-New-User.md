@@ -30,3 +30,13 @@ This REST API is designed to receive and response to Likes To Chill Android App 
 * **Success Response:**
 
 * **Code:**
+
+```
+{
+   "id":"1146733445743",
+   "first_name":"Sean",
+   "last_name":"O'Fallon",
+   "email":"sofallon@email.com",
+   "gender":"male"
+}
+```
