@@ -26,6 +26,6 @@ This REST API is designed to receive and response to Likes To Chill Android App 
 ```
   {
         "MovieTitle": "Frozen",
-        "userId": "1188444779945743"
+        "userId": "118847994354743"
   }
 ```
