@@ -6,7 +6,7 @@ This REST API is designed to receive and response to Likes To Chill Android App 
 
 * **URL**
 
-  `/usres`
+  `/users`
 
 * **Method:**
  
