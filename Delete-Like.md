@@ -22,8 +22,9 @@ This REST API is designed to receive and response to Likes To Chill Android App 
 
 * **Success Response:**
 
-  <_Returns a JSON of movie deleted from database._>
+  <_Returns boolean value._>
 
   * **Code:** 200 <br />
   * **Content:** 
 
+`True`
