@@ -1,5 +1,5 @@
+## Final Product
 	
-**Final Product**:
 The completion of the final project goals from the original project proposal is assessed as a percentage, calculated as the aggregate project value of the goals that were met relative to the total value of all the goals from the proposal, taking into account goals that were partially met and adding the value of any project outcomes in excess of the stated goals. 120 points if percentage is above 80; 0 points if percentage is below 20; otherwise points = 1.5 x percentage.
 
 Our final product did not accomplish everything we originally set out to do. Originally, we intended for users to add songs to their Like Bucket in addition to movies. We also were unable to implement the match users algorithm, and with it, the chat functionality.
@@ -31,10 +31,9 @@ However, we were able to accomplish most of what we set out to do, and that was 
 Total: 580/700 = 82.85%
 
 
+## Midpoint Product
 
-
-    
-**Midpoint Product**: Did the team meet the midpoint goals from the project proposal? The team should self-assess a percentage, calculated as the aggregate project value of the goals that were met, the (less than 100%) value of goals that were partially met, and the value of outcome in excess of the stated goals. The self-assessed percentage may be reevaluated during grading.
+Did the team meet the midpoint goals from the project proposal? The team should self-assess a percentage, calculated as the aggregate project value of the goals that were met, the (less than 100%) value of goals that were partially met, and the value of outcome in excess of the stated goals. The self-assessed percentage may be reevaluated during grading.
 
 Our product did not meet the midpoint goals. An amount of time was spent researching different technologies. We were originally set to implement Google Firebase, however, this was outside the requirements of the project and we had to switch to a different database. Our team then considered DynamoDB as our database, however, for our project, we needed a relational database. We all settled on MySQL.
 
