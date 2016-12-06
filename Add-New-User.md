@@ -28,8 +28,11 @@ This REST API is designed to receive and response to Likes To Chill Android App 
 ```
 
 * **Success Response:**
+  
+  <_Returns a JSON of new user added to the system._>
 
-* **Code:**
+  * **Code:** 200 <br />
+  * **Content:** 
 
 ```
 {
