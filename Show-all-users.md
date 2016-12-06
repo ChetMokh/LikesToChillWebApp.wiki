@@ -1,4 +1,4 @@
-**Show all users**
+**Likes To Chill API Documentation**
 ----
 This REST API is designed to receive and response to Likes To Chill Android App requests for different functionalities like adding, deleting and getting users, movies and conversations.
 
