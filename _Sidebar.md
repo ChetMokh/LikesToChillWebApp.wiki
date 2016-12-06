@@ -7,3 +7,4 @@
 5. [Testing](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Testing)
 6. [Build+Deploy] (https://github.com/ChetMokh/LikesToChillWebApp/wiki/Build-and-Deploy)
 7. [Presentation](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Presentation)
+7. [API Documentation](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Show-all-users)
