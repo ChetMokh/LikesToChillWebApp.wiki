@@ -5,6 +5,7 @@
 3. [Requirements+Design](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Requirements-Design)
 4. API Documentation
   * [Show All Users](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Show-all-users)
+  * [Get User By Id](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Get-User-By-Id)
   * [Add New User](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Add-New-User)
 5. [Development Process](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Development-Process)
 6. [Testing](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Testing)
