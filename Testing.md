@@ -12,7 +12,7 @@ We also developed number of integration test to test every line of our code and 
 We are using Circle Ci for continuous integration and deployment.
 [Check Circle Ci here](https://circleci.com/gh/ChetMokh/LikesToChillWebApp/tree/master)
 
-We are also using CodeCov to see how much of our code is covered in our tests. 
+We are also using CodeCov for test code coverage.
 [Check CodeCov here](https://codecov.io/gh/ChetMokh/LikesToChillWebApp)
 
 
