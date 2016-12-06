@@ -19,7 +19,7 @@ We are also using CodeCov for test code coverage.
 ***
 
 ## Android App
-We were able to fix the CircleCi integration as well as CodeCov
+We were able to fix the [CircleCi](https://circleci.com/gh/BRX0102/L2CAndroid) integration as well as [CodeCov](https://codecov.io/gh/BRX0102/L2CAndroid)
 The Android app is currently testing the creation of the User profile. We currently have it set up to create a user on the local Android machine. The test checks to see if it is able to make a User with the default parameters: ID, First Name, Last Name, Zip Code, Email, Gender, Date of Birth, and About Profile. This user class was used on the local MySQLiteHelper database used to hold all user profile's loaded on to the device, as well as, what would have been, the matched profiles.
 
 We had to create two user classes, as OKHTTP did not agree with the original User class. We are planning to merge both as soon as possible. The second user class, also has it's default parameters tested as well: ID, First Name, Last Name, Zip Code, Email, Gender, Date of Birth, and About Profile. This class was used to create a new profile on the Web App as well as check to see if the user exists in the database as well. 
