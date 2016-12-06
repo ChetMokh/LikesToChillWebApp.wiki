@@ -18,7 +18,6 @@ This REST API is designed to receive and response to Likes To Chill Android App 
 
   * **Code:** 200 <br />
   * **Content:** 
-
 ```
   {
           "fName": "Brian",
@@ -40,4 +39,3 @@ This REST API is designed to receive and response to Likes To Chill Android App 
         "userId": "1188444779945743",
         "userLocation": "93445"
   }
- 
