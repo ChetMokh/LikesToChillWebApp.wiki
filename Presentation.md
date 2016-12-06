@@ -8,4 +8,6 @@
 [Midpoint Presentation](https://drive.google.com/a/csumb.edu/file/d/0B2Hxet1hqNPaN1VNUVp6b3otN0k/view?usp=sharing)(Video-Silent)
 
 ## GitHub
-[GitHub](https://github.com/ChetMokh/LikesToChillWebApp/wiki)
+[Webapp GitHub](https://github.com/ChetMokh/LikesToChillWebApp)
+
+[Android Github](https://github.com/BRX0102/L2CAndroid)
