@@ -1,7 +1,7 @@
 **Development Process**: source control, code reviews, code quality.
 
 ## GitHub Repositories
-Our project was split into two repositories. [Android](https://github.com/BRX0102/L2CAndroid) and [WebApp](https://github.com/ChetMokh/LikesToChillWebApp).
+Our project was split into two repositories. [Android](https://github.com/BRX0102/L2CAndroid) and [Webapp](https://github.com/ChetMokh/LikesToChillWebApp).
 
 ## Code Review
 
