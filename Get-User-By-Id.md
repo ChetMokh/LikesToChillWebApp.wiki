@@ -12,6 +12,11 @@ This REST API is designed to receive and response to Likes To Chill Android App 
  
   `GET`
 
+* **Required:**
+
+  `userId = [int] `
+
+
 * **Success Response:**
   
   <_Returns a JSON of specific user in the system._>
