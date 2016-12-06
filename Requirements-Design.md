@@ -14,5 +14,3 @@
 ## [Wireframes](https://drive.google.com/a/csumb.edu/file/d/0B2Hxet1hqNPaNmphSHlsd1NZXzA/view?usp=sharing)(PDF)
 
 ## [Database Mockup](https://drive.google.com/open?id=0B-ck5JKWhf4QYWlUN19KNlRvcmc)(PDF)
-
-## Acceptance Tests
