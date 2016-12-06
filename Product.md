@@ -31,6 +31,8 @@ However, we were able to accomplish most of what we set out to do, and that was 
 Total: 580/700 = 82.85%
 
 
+***
+
 ## Midpoint Product
 
 Did the team meet the midpoint goals from the project proposal? The team should self-assess a percentage, calculated as the aggregate project value of the goals that were met, the (less than 100%) value of goals that were partially met, and the value of outcome in excess of the stated goals. The self-assessed percentage may be reevaluated during grading.
