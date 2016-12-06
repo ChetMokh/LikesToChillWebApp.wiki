@@ -1,4 +1,4 @@
-[Midpoint Milestone Rubric](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Midpoint-Milestone-Rubric)
+[Final Milestone Rubric](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Midpoint-Milestone-Rubric)
 
 1. [Product](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Product)
 2. [Teamwork](https://github.com/ChetMokh/LikesToChillWebApp/wiki/Teamwork)
