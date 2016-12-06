@@ -14,15 +14,11 @@ This REST API is designed to receive and response to Likes To Chill Android App 
 
 * **Required:**
 
-  `userId = [String] 
-   
-   movieTitle = [String]`
 
+  `userId = [String]`
+
+  `movieTitle = [String]`
 
 
 * **Success Response:**
-  
-  <_Returns a JSON of movies from a specific User._>
 
-  * **Code:** 200 <br />
-  * **Content:** 
