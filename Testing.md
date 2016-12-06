@@ -4,7 +4,7 @@ We created a lot of tests to make sure that our webapp is functional and tested 
 We used unit tests to make sure our POJO classes are working and nothing is wrong with the webapp.
 We also developed number of integration test to test every line of our code and make sure all different parts of the system works. Also testing all communications between database and the webapp.
 
-[Unit Tests] (https://github.com/ChetMokh/LikesToChillWebApp/tree/master/src/test/java/softwareEngineering/LikesToChillWebApp/Unit/Test)
+[Unit Tests] (https://github.com/ChetMokh/LikesToChillWebApp/blob/master/src/test/java/softwareEngineering/LikesToChillWebApp/Unit/Test/ModelUnitTest.java)
 
 [Integration Tests]
 (https://github.com/ChetMokh/LikesToChillWebApp/tree/master/src/test/java/softwareEngineering/LikesToChillWebApp/Integration/Test)
