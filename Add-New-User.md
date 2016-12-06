@@ -35,11 +35,14 @@ This REST API is designed to receive and response to Likes To Chill Android App 
   * **Content:** 
 
 ```
-{
-   "id":"1146733445743",
-   "first_name":"Sean",
-   "last_name":"O'Fallon",
-   "email":"sofallon@email.com",
-   "gender":"male"
-}
+  {
+        "fName": "Sean",
+        "lName": "OFallon",
+        "userAbout": "about me",
+        "userDOB": "27",
+        "userEmail": "sofallon@email.com",
+        "userGender": "Male",
+        "userId": "1188444779945743",
+        "userLocation": "93445"
+  }
 ```
