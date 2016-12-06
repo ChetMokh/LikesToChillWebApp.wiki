@@ -10,4 +10,4 @@
 * Database works perfectly and communicating with the webapp smoothly.
 * Created a Tomcat 8 server on AWS and deployed the webapp.
 * Using Circle Ci and AWS Elastic Bean Stalk created continuous deployment.
-* [Here is the link to AWS Webapp](http://lowcost-env.8jm8a7kdcg.us-west-2.elasticbeanstalk.com/)
+  * [Here is the link to AWS Webapp](http://lowcost-env.8jm8a7kdcg.us-west-2.elasticbeanstalk.com/)
