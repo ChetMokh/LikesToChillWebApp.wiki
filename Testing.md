@@ -1,7 +1,22 @@
-**Testing**: especially unit tests, integration tests.
 
 ## WebApp
-CircleCi is connected to the project but we need to develop the tests to be able to use the integration test.
+We created a lot of tests to make sure that our webapp is functional and tested for deployment.
+We used unit tests to make sure our POJO classes are working and nothing is wrong with the webapp.
+We also developed number of integration test to test every line of our code and make sure all different parts of the system works. Also testing all communications between database and the webapp.
+
+[Unit Tests] (https://github.com/ChetMokh/LikesToChillWebApp/tree/master/src/test/java/softwareEngineering/LikesToChillWebApp/Unit/Test)
+
+[Integration Tests]
+(https://github.com/ChetMokh/LikesToChillWebApp/tree/master/src/test/java/softwareEngineering/LikesToChillWebApp/Integration/Test)
+
+We are using Circle Ci for continuous integration and deployment. 
+[You can see our Circle Ci here.](https://circleci.com/gh/ChetMokh/LikesToChillWebApp/tree/master)
+
+We are also using CodeCov to see how much of our code is covered in our tests. 
+[You can check our CodeCov here.](https://codecov.io/gh/ChetMokh/LikesToChillWebApp)
+
+
+***
 
 ## Android App
 We were able to fix the CircleCi integration as well as CodeCov
